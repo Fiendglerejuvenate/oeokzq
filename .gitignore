@@ -1,0 +1,15 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules
+.idea
+/test/test_api_keys.json
+/build
+npm-debug.log
+source/images
+.DS_Store
+todo
+.env
+dist/
+.vim
+tags
+.undodir
+Session.vim
